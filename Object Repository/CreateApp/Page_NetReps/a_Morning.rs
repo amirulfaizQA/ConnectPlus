@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>a_Morning</name>
+   <tag></tag>
+   <elementGuidId>d22e5aa4-3345-4330-94a5-6b7ed02fe2d4</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>.bootstrap-select[data-renderto=&quot;ModalCreateActivity&quot;]:nth-child(10) li:nth-child(2) a</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' bootstrap-select ') and (@data-renderto = 'ModalCreateActivity') and (position() = 10)]//*[(name() = 'li') and (position() = 2)]//a</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value></value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>ecfcb7ef-0bdf-4749-8426-10719a931d59</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tabindex</name>
+      <type>Main</type>
+      <value>0</value>
+      <webElementGuid>04278888-a26a-480b-94fd-33d7884c2cd0</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Morning</value>
+      <webElementGuid>61b529bb-3bec-4cad-b1ad-ef11f383dc2f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-f846b38f7f69cd1376a305ae08e23a54</value>
+      <webElementGuid>f54dfddd-fdba-43c4-81c1-f8ddf3f9f68b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' bootstrap-select ') and (@data-renderto = 'ModalCreateActivity') and (position() = 10)]//*[(name() = 'li') and (position() = 2)]//a</value>
+      <webElementGuid>3a8eac59-a8ca-44fe-bf82-d902c268b764</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' bootstrap-select ') and (@data-renderto = 'ModalCreateActivity') and (position() = 10)]//*[(name() = 'li') and (position() = 2)]//a</value>
+      <webElementGuid>32048a98-3d60-4e42-bb4a-1ec0f58486dc</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//a[(text() = 'Morning' or . = 'Morning')]</value>
+      <webElementGuid>2fdc368c-4a0f-4930-bd66-df774860d1e3</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

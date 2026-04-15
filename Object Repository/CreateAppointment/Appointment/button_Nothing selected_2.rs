@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_Nothing selected_2</name>
+   <tag></tag>
+   <elementGuidId>645d6013-9937-408a-8c77-dc51fcb4021c</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@data-id = 'selectStartTime']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>[data-id=&quot;selectStartTime&quot;]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value></value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>4599a3a5-571a-4b08-9e3d-ce86eb0e04e9</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>3989771d-7596-4a99-9114-4ac359c7850e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>btn dropdown-toggle selectpicker empty btn-default</value>
+      <webElementGuid>cb3df393-3b1f-48e5-b9cf-482628f0f207</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-toggle</name>
+      <type>Main</type>
+      <value>dropdown</value>
+      <webElementGuid>43f0208d-a853-4d3a-ab5b-d2e5eb6d5902</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-id</name>
+      <type>Main</type>
+      <value>selectStartTime</value>
+      <webElementGuid>00a078ce-b840-4ae7-84f9-48795258f1b3</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>title</name>
+      <type>Main</type>
+      <value>Nothing selected</value>
+      <webElementGuid>07795bb1-ae3d-46b5-b6f5-68cc2220881b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Nothing selected </value>
+      <webElementGuid>3eaa823d-2bd9-4a3e-b97f-425316e40e05</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-f2c67d3c6d70cac29e758286d45c9150</value>
+      <webElementGuid>0dedf697-b03d-4d8a-8213-4a17262ab9ff</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@data-id = 'selectStartTime']</value>
+      <webElementGuid>aff808b2-23b4-497d-a0b3-6c06be1c3c29</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@data-id = 'selectStartTime']</value>
+      <webElementGuid>3ddd614f-70a2-48aa-8fa7-0ae79ca8fd0b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//button[@type = 'button' and @title = 'Nothing selected' and (text() = 'Nothing selected ' or . = 'Nothing selected ')]</value>
+      <webElementGuid>c673dd84-ed4c-43b1-8700-366858434d72</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

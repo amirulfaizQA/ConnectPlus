@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>li_2Contacts selection</name>
+   <tag></tag>
+   <elementGuidId>e49b722f-f3b2-4c62-aeb4-c41884c4500e</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' complete ')]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>.complete</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value></value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>li</value>
+      <webElementGuid>bf9a88f9-0ae6-43ae-95f1-68bc753f180c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-target</name>
+      <type>Main</type>
+      <value>#wizardAgenda_step2</value>
+      <webElementGuid>3c180853-fcbc-47fd-9e43-c1f4db697e54</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-number</name>
+      <type>Main</type>
+      <value>2</value>
+      <webElementGuid>0976c274-2d94-42fd-8c9f-83ec4e7bbb2d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>complete</value>
+      <webElementGuid>9a9245e7-3f1e-4130-b484-cbf7dce2c02f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>2Contacts selection</value>
+      <webElementGuid>55c8b7af-0442-45bd-9431-b4b3298a8e10</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-9cd1706ba4fd65167d303d97fd0e8308</value>
+      <webElementGuid>5efc5231-7d98-41a7-8723-4fc517479ff5</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' complete ')]</value>
+      <webElementGuid>03772ae5-594e-4c25-8360-2a861248db6a</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' complete ')]</value>
+      <webElementGuid>7410ad5e-2d04-4345-ab53-30e4de41c79c</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//li[(text() = '2Contacts selection' or . = '2Contacts selection')]</value>
+      <webElementGuid>6ff83936-1685-4918-af2c-47f068b8259b</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

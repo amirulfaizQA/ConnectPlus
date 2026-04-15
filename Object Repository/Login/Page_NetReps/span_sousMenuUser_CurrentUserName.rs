@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span_sousMenuUser_CurrentUserName</name>
+   <tag></tag>
+   <elementGuidId>9e8ab5d6-4a23-4146-a4c0-7601c6442003</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id = 'sousMenuUser_CurrentUserName']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#sousMenuUser_CurrentUserName</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value></value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>4808d577-26cb-4d67-9b10-a75dd02f483d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>sousMenuUser_CurrentUserName</value>
+      <webElementGuid>4c67f071-e533-47b2-9092-0ba66877ebb9</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value> Chong David</value>
+      <webElementGuid>ae7cbf30-e25d-4e2d-bc16-c247ea9fe1a2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-90210771b88ad1b99fb8e5ca0f050914</value>
+      <webElementGuid>373088f0-7781-46ac-a71f-60af3bae5729</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@id = 'sousMenuUser_CurrentUserName']</value>
+      <webElementGuid>43ca2fde-c119-484a-9328-5642e30388a8</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@id = 'sousMenuUser_CurrentUserName']</value>
+      <webElementGuid>6699c046-e17c-49eb-8bbd-0f8615f3785f</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[@id = 'sousMenuUser_CurrentUserName' and (text() = ' Chong David' or . = ' Chong David')]</value>
+      <webElementGuid>afe81acb-c2c4-4016-891a-375274e13cf5</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>a_Calendar</name>
+   <tag></tag>
+   <elementGuidId>b384fcf8-150a-48b4-9e6d-7d300627637d</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@href = '/connectplus/Activity/Agenda']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>[href=&quot;\/connectplus\/Activity\/Agenda&quot;]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value></value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>8bb3963c-61cc-47c0-9495-ef9033164095</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>href</name>
+      <type>Main</type>
+      <value>/connectplus/Activity/Agenda</value>
+      <webElementGuid>e9367ca5-eaf1-4f9e-85f1-87977bb2041f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>dropdown-toggle</value>
+      <webElementGuid>f3f4bbf1-677a-43b6-bf1b-71fdab63d9e3</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>
+                Calendar
+            </value>
+      <webElementGuid>419a5441-c0d4-4666-8087-4bbb07981369</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-bbffb6b235e40bb5b71cc3514437a317</value>
+      <webElementGuid>c9bfa2f3-f2e7-40b7-86a2-e8e1aaabb803</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@href = '/connectplus/Activity/Agenda']</value>
+      <webElementGuid>a7fd44e7-20a8-48e2-91f3-6bb8ba57350e</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@href = '/connectplus/Activity/Agenda']</value>
+      <webElementGuid>64f0a711-63da-4771-a713-4122d444ee17</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//a[@href = '/connectplus/Activity/Agenda' and (text() = '
+                Calendar
+            ' or . = '
+                Calendar
+            ')]</value>
+      <webElementGuid>79acd1af-72b6-426e-9bc6-a20e2a00c7ca</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

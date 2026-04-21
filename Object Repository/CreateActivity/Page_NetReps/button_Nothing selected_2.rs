@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_Nothing selected_2</name>
+   <tag></tag>
+   <elementGuidId>569fb374-53ed-4463-b669-c98c87c7bc2f</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id = 'PopupCreateReport_Field_SPECIFIC_Key_Message_body']//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' selectpicker ') and contains(concat(' ', normalize-space(@class), ' '), ' btn ')]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#PopupCreateReport_Field_SPECIFIC_Key_Message_body .selectpicker.btn</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value></value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>cf9dc734-adec-43c6-8249-a7d432d0ed4a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>4c966464-cc05-4ba8-a7fc-f990254f2b54</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>btn dropdown-toggle selectpicker empty btn-default</value>
+      <webElementGuid>efb0f341-8144-47aa-a4f7-52ca0bc557e2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-toggle</name>
+      <type>Main</type>
+      <value>dropdown</value>
+      <webElementGuid>80242006-feb7-4fce-b4f6-03c12b7daa4c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-id</name>
+      <type>Main</type>
+      <value>PopupCreateReport_Field_1000000005select</value>
+      <webElementGuid>09db922d-773c-4651-8596-1450d9438d26</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>title</name>
+      <type>Main</type>
+      <value>Nothing selected</value>
+      <webElementGuid>e438b6db-705e-493e-b402-d7750233c96f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Nothing selected </value>
+      <webElementGuid>240431c4-4848-4c03-bf6b-ccdd2dafb1cb</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-edfc1d10d01081c7095428c25ac4e95f</value>
+      <webElementGuid>ffe8993a-0b25-4172-8625-0bb1e6a0c8f9</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@id = 'PopupCreateReport_Field_SPECIFIC_Key_Message_body']//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' selectpicker ') and contains(concat(' ', normalize-space(@class), ' '), ' btn ')]</value>
+      <webElementGuid>9d17ca3b-dd96-47b7-b1a7-4f3f0d8c6314</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@id = 'PopupCreateReport_Field_SPECIFIC_Key_Message_body']//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' selectpicker ') and contains(concat(' ', normalize-space(@class), ' '), ' btn ')]</value>
+      <webElementGuid>ec88445e-3288-4a93-bd8c-1f61ecf70ebe</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//button[@type = 'button' and @title = 'Nothing selected' and (text() = 'Nothing selected ' or . = 'Nothing selected ')]</value>
+      <webElementGuid>31fc44ab-0511-456f-b803-c7a67de40cfc</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_Nothing selected_1</name>
+   <tag></tag>
+   <elementGuidId>b5012c50-7247-42b5-923c-86ac27c3a179</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@data-id = 'wizardActivityCreate_selectPeriod']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>[data-id=&quot;wizardActivityCreate_selectPeriod&quot;]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value></value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>a6803fab-b840-4481-a5b5-80cf5453d635</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>bed84c19-61c0-4d3e-b334-7eec5a83a32d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>btn dropdown-toggle selectpicker empty btn-default</value>
+      <webElementGuid>f31e229b-009a-4af8-bd3c-18478e82161a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-toggle</name>
+      <type>Main</type>
+      <value>dropdown</value>
+      <webElementGuid>d3e966e4-c6a8-4873-988c-0c56a264baee</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-id</name>
+      <type>Main</type>
+      <value>wizardActivityCreate_selectPeriod</value>
+      <webElementGuid>4ecb7220-b6d0-4c11-9cce-0f20020b597b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>title</name>
+      <type>Main</type>
+      <value>Nothing selected</value>
+      <webElementGuid>25507061-afaa-4f76-85c5-7955fc12773d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Nothing selected </value>
+      <webElementGuid>a205cb64-dce2-4750-b962-8e093c854271</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-dae738a431b29b0adc13db345c792aa8</value>
+      <webElementGuid>f8c59111-0997-4f0b-97c6-086825f6d727</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@data-id = 'wizardActivityCreate_selectPeriod']</value>
+      <webElementGuid>4cda1192-fd6b-4273-8d54-03f5b865711a</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@data-id = 'wizardActivityCreate_selectPeriod']</value>
+      <webElementGuid>d8693eaa-9ba6-4f7c-af07-597756eeda4a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//button[@type = 'button' and @title = 'Nothing selected' and (text() = 'Nothing selected ' or . = 'Nothing selected ')]</value>
+      <webElementGuid>e574cbfe-e8d9-4368-9116-6ca2eba3b4fe</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

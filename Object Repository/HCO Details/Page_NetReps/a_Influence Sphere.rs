@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>a_Influence Sphere</name>
+   <tag></tag>
+   <elementGuidId>6403b098-c5f4-4b31-aa0f-ca269fd6b7a8</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@href = '#EstablishmentDetails_ContactInfluenceSphere']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>[href=&quot;\#EstablishmentDetails_ContactInfluenceSphere&quot;]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value></value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>1d362883-ade5-4ba2-9570-3284a607b1b8</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>href</name>
+      <type>Main</type>
+      <value>#EstablishmentDetails_ContactInfluenceSphere</value>
+      <webElementGuid>bf97c35a-720b-4b86-b219-295204183410</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-toggle</name>
+      <type>Main</type>
+      <value>tab</value>
+      <webElementGuid>9e304ecf-d28c-4dc0-84de-f8968becc307</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Influence Sphere</value>
+      <webElementGuid>5219cd08-a0da-493e-8370-b2ada44070b7</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-cddcdbc382d205845446e3410929c7c6</value>
+      <webElementGuid>777cb46d-8525-4425-a4c2-c332acad338c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@href = '#EstablishmentDetails_ContactInfluenceSphere']</value>
+      <webElementGuid>daa01fc9-d6c7-4054-935f-714a5b81049b</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@href = '#EstablishmentDetails_ContactInfluenceSphere']</value>
+      <webElementGuid>1044e714-6c46-4448-b962-45bd77cb7616</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//a[@href = '#EstablishmentDetails_ContactInfluenceSphere' and (text() = 'Influence Sphere' or . = 'Influence Sphere')]</value>
+      <webElementGuid>6c166446-cf9a-4bb4-8846-7d29bff353f6</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

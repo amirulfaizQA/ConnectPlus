@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_Validate</name>
+   <tag></tag>
+   <elementGuidId>0022919c-870d-4200-a638-dd7549b8b024</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@onclick = 'Application.Main.Controls.PopupCreateReport.validateActivityReport();']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>[onclick=&quot;Application\.Main\.Controls\.PopupCreateReport\.validateActivityReport\(\)\;&quot;]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value></value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>f7a101f4-c5cc-4ca7-82d5-a4af560f4b9d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>8077e5af-ba9b-4475-9ee6-6e4aeb7fa907</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-hidemodereadonly</name>
+      <type>Main</type>
+      <value>true</value>
+      <webElementGuid>87cb1328-afff-4498-a40e-055b61d5128a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>btn btn-action btn-small-mobile-first</value>
+      <webElementGuid>d388ca5d-0627-4845-a7bf-e73b0aea96db</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-role</name>
+      <type>Main</type>
+      <value>ValidateReport</value>
+      <webElementGuid>f08d3c4b-c527-4de6-8a04-fd8a0ae0ee97</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-dismiss</name>
+      <type>Main</type>
+      <value>modal</value>
+      <webElementGuid>80d280be-54bc-431b-849e-3cf7e98188c9</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>onclick</name>
+      <type>Main</type>
+      <value>Application.Main.Controls.PopupCreateReport.validateActivityReport();</value>
+      <webElementGuid>2f3875fb-5ffb-4d3c-af66-d72ab1dd2660</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>
+                    
+                Validate</value>
+      <webElementGuid>311c3dc1-8487-404e-a01d-950301f583ba</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-233a951477e9cd48c4f194800ba2e867</value>
+      <webElementGuid>a18f55a0-8378-4765-865d-c6c8df376ab9</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@onclick = 'Application.Main.Controls.PopupCreateReport.validateActivityReport();']</value>
+      <webElementGuid>c806840f-c98b-4943-8e28-a7b046062070</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@onclick = 'Application.Main.Controls.PopupCreateReport.validateActivityReport();']</value>
+      <webElementGuid>3c15cce8-690a-4dfc-b501-4ce417dab351</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//button[@type = 'button' and (text() = '
+                    
+                Validate' or . = '
+                    
+                Validate')]</value>
+      <webElementGuid>42175947-46f0-4bd1-94fd-277d484ddc6a</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

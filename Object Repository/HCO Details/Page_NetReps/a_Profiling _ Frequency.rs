@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>a_Profiling _ Frequency</name>
+   <tag></tag>
+   <elementGuidId>0831f31d-04c6-4312-b8a8-902ae4323390</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@href = '#EstablishmentDetails_MenuQualif']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>[href=&quot;\#EstablishmentDetails_MenuQualif&quot;]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value></value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>aca2457e-65cf-48ff-b581-f455e3f285e7</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>href</name>
+      <type>Main</type>
+      <value>#EstablishmentDetails_MenuQualif</value>
+      <webElementGuid>74577d0e-170c-468c-952c-fbbe42b86d75</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-toggle</name>
+      <type>Main</type>
+      <value>tab</value>
+      <webElementGuid>2c5aedfd-b147-4784-9da4-b3f91847826f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Profiling / Frequency</value>
+      <webElementGuid>dd89a984-4879-43b8-8695-36db126cf605</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-08746883ba21c79f4e80c93c40139400</value>
+      <webElementGuid>8d4406dc-d2fa-4c7b-b599-cb20a34740bd</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@href = '#EstablishmentDetails_MenuQualif']</value>
+      <webElementGuid>f18e17cd-b066-4301-b6ff-72cd10527591</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@href = '#EstablishmentDetails_MenuQualif']</value>
+      <webElementGuid>5f86867a-9cbb-4a8d-9cc7-16cbcfc2ae34</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//a[@href = '#EstablishmentDetails_MenuQualif' and (text() = 'Profiling / Frequency' or . = 'Profiling / Frequency')]</value>
+      <webElementGuid>dd8904b8-072c-4a37-9917-732298bc92f4</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_ImajPersonSearche_Grid_toolbar_mobileFirs</name>
+   <tag></tag>
+   <elementGuidId>ad38e91f-de80-4e15-b9c3-7d26444fa4a2</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' odd ') and (position() = 1)]//*[@id = 'ImajPersonSearche_Grid_toolbar_mobileFirst_button_contextMenu']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>.odd:nth-child(1) #ImajPersonSearche_Grid_toolbar_mobileFirst_button_contextMenu</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value></value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>00b35b8e-96d6-4dd5-86bc-5e81d3d72be7</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-type</name>
+      <type>Main</type>
+      <value>GridEstablshment_MobilefirstMoreAction</value>
+      <webElementGuid>0e88ad29-f019-491d-89ac-9acddb6b52bb</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value> dropdown-toggle</value>
+      <webElementGuid>c9d1eb49-bdfb-4452-b9b0-616bae7e5ee9</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-toggle</name>
+      <type>Main</type>
+      <value>dropdown</value>
+      <webElementGuid>14da17f0-3d51-4f30-9c03-251306b4fc9c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>aria-expanded</name>
+      <type>Main</type>
+      <value>false</value>
+      <webElementGuid>3f27cda6-3b25-472a-b97d-023fb268a39c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>ImajPersonSearche_Grid_toolbar_mobileFirst_button_contextMenu</value>
+      <webElementGuid>a477b0f1-b2bf-402f-befd-6c3619f445f9</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-83142b4522c3479e57e3fa3394f8644f</value>
+      <webElementGuid>421892c0-25af-4c8d-be3f-c19cefdd10d0</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' odd ') and (position() = 1)]//*[@id = 'ImajPersonSearche_Grid_toolbar_mobileFirst_button_contextMenu']</value>
+      <webElementGuid>c0aa15ad-b033-430d-92ba-a4c0cc40ff4e</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' odd ') and (position() = 1)]//*[@id = 'ImajPersonSearche_Grid_toolbar_mobileFirst_button_contextMenu']</value>
+      <webElementGuid>6e6cbf4c-36f9-407f-9f7a-819448329486</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//button[@id = 'ImajPersonSearche_Grid_toolbar_mobileFirst_button_contextMenu']</value>
+      <webElementGuid>abedfd23-42ea-4092-bfe6-c1b5b26b58b8</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>a_Positive</name>
+   <tag></tag>
+   <elementGuidId>c485f36e-4444-4583-96a6-5e15b75679b4</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' selectpicker ') and contains(concat(' ', normalize-space(@class), ' '), ' inner ')]//*[(name() = 'li') and (position() = 2)]//a</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>.selectpicker.inner li:nth-child(2) a</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value></value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>4ad3e407-e151-44bc-a8d7-aade2a8f3dd3</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tabindex</name>
+      <type>Main</type>
+      <value>0</value>
+      <webElementGuid>60ed3499-301c-42bf-9f59-cd84e84ce91d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Positive</value>
+      <webElementGuid>35e7c785-1498-4817-b501-2566f9c63309</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-a5e7296dfb9a8cbcf32ec79435240196</value>
+      <webElementGuid>4e04bb2a-b74c-4b76-8c20-d814646c7068</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' selectpicker ') and contains(concat(' ', normalize-space(@class), ' '), ' inner ')]//*[(name() = 'li') and (position() = 2)]//a</value>
+      <webElementGuid>1c8a4032-96f0-4e82-845c-8921e1ef4483</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' selectpicker ') and contains(concat(' ', normalize-space(@class), ' '), ' inner ')]//*[(name() = 'li') and (position() = 2)]//a</value>
+      <webElementGuid>7fd9dafd-50bc-4bcc-9660-4b35eb412643</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//a[(text() = 'Positive' or . = 'Positive')]</value>
+      <webElementGuid>82c08d7c-ea8b-47c2-b5ee-076367328b3b</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>
